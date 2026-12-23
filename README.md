@@ -1,6 +1,6 @@
 # Md. Helal Uddin
 
-**Senior Software Engineer and Team Lead at Logic Software Ltd. | Dhaka, Bangladesh**
+**Senior Software Engineer and Team Lead at [Logic Software Ltd.](https://logicsoftbd.com/) | Dhaka, Bangladesh**
 
 I build ERP and automation platforms for the textile, garments, footwear and trims industries. I work mainly with PHP, Laravel, Oracle, Node.js and WebSocket, and I lead the teams behind Platform Footwear, Platform Trims and Platform Buyinghouse.
 
